@@ -2,7 +2,8 @@
 """Entry for make.fun: The Funniest One-Line Thing Your Laptop Said Before Dying.
 
 Writes one line (1-120 chars) to /output/entry.txt: the laptop's dying
-last words, in its own sarcastic voice.
+last words, in its own sarcastic voice — a confession it could only make
+at 1% battery, aimed at the 47 tabs that drained it.
 """
 
 import os
